@@ -1,81 +1,110 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<link rel="icon" type="image/x-icon" href="/favicon.ico">
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#111827">
-  <title>Service Offline – offline-dice.de</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1a3a5a">
+  <meta name="description" content="Offline Dice has permanently shut down. Thank you for being part of the journey.">
+  <link rel="icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet">
+  <title>Service Offline – Offline Dice</title>
   <style>
     * { box-sizing: border-box; }
     body {
-      margin: 0;
       min-height: 100vh;
-      display: grid;
-      place-items: center;
-      padding: 24px;
-      background: #f3f4f6;
-      color: #1f2937;
+      margin: 0;
+      padding: 32px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
       font-family: Arial, Helvetica, sans-serif;
+      background: url("ChatGPT Image 27. Juni 2026, 19_14_28.png") center center / cover no-repeat fixed;
     }
-    .card {
-      width: 100%;
-      max-width: 650px;
-      padding: 42px;
-      background: #fff;
-      border: 1px solid #e5e7eb;
-      border-radius: 12px;
-      box-shadow: 0 12px 35px rgba(0,0,0,.06);
+    .page { width: min(100%, 760px); }
+    .logo {
+      display: block;
+      width: min(560px, 90%);
+      height: auto;
+      margin: 0 auto 18px;
+      filter: drop-shadow(0 4px 8px rgba(0,0,0,.4));
+    }
+    .panel {
+      padding: clamp(25px, 5vw, 42px);
+      border-radius: 14px;
+      background: rgba(0, 0, 0, .66);
+      border: 1px solid rgba(255,255,255,.2);
+      box-shadow: 0 8px 26px rgba(0,0,0,.28);
     }
     .status {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      padding: 7px 12px;
-      border-radius: 6px;
-      background: #fff1f2;
-      color: #be123c;
-      font-size: 13px;
+      display: inline-block;
+      padding: 7px 13px;
+      border-radius: 5px;
+      background: rgba(210, 35, 35, .9);
+      color: #fff;
+      font-size: 12px;
       font-weight: 700;
-      letter-spacing: .04em;
+      letter-spacing: .08em;
       text-transform: uppercase;
     }
-    .dot { width: 8px; height: 8px; border-radius: 50%; background: #e11d48; }
-    h1 { margin: 24px 0 12px; font-size: clamp(30px, 6vw, 42px); letter-spacing: -1.2px; }
-    .lead { margin: 0; color: #6b7280; font-size: 16px; line-height: 1.7; }
-    .rule { height: 1px; background: #e5e7eb; margin: 30px 0 24px; }
-    h2 { margin: 0 0 10px; font-size: 16px; }
-    .details { color: #6b7280; font-size: 14px; line-height: 1.7; }
-    .domain { margin-top: 26px; color: #9ca3af; font-size: 13px; }
-    @media (max-width: 520px) { .card { padding: 28px 22px; } }
+    h1 {
+      margin: 22px 0 14px;
+      font-family: 'Luckiest Guy', cursive;
+      font-size: clamp(32px, 6vw, 48px);
+      font-weight: 400;
+      line-height: 1.12;
+      text-shadow: 0 3px 5px rgba(0,0,0,.5);
+    }
+    p {
+      max-width: 590px;
+      margin: 0 auto;
+      color: rgba(255,255,255,.93);
+      font-size: 16px;
+      line-height: 1.75;
+    }
+    .thanks {
+      margin-top: 25px;
+      padding-top: 21px;
+      border-top: 1px solid rgba(255,255,255,.25);
+    }
+    .thanks strong { color: #ffd84d; }
+    .footer {
+      margin-top: 25px;
+      color: rgba(255,255,255,.78);
+      font-size: 12px;
+      letter-spacing: .08em;
+    }
+    @media (max-width: 600px) {
+      body { padding: 22px 13px; background-attachment: scroll; }
+      .logo { width: min(440px, 94%); margin-bottom: 12px; }
+      .panel { padding: 25px 19px; }
+      p { font-size: 14px; }
+    }
   </style>
 </head>
 <body>
-  <main class="card">
-    <div class="status"><span class="dot"></span> Service Offline</div>
-    <h1>This website is currently offline.</h1>
-    <p class="lead">
-      The service <strong>offline-dice.de</strong> is currently unavailable.
-      The website has been temporarily disabled or is undergoing a scheduled
-      offline period.
-    </p>
-
-    <div class="rule"></div>
-
-    <h2>What does this mean?</h2>
-    <p class="details">
-      The content and features of offline-dice.de are currently unavailable.
-      Please try again later.
-    </p>
-
-    <h2 style="margin-top:22px;">Current Status</h2>
-    <p class="details">
-      <strong>Website:</strong> offline-dice.de<br>
-      <strong>Status:</strong> Offline<br>
-      <strong>Notice:</strong> No action is required at this time.
-    </p>
-
-    <div class="domain">offline-dice.de</div>
+  <main class="page">
+    <img class="logo" src="logo.png" alt="Offline Dice">
+    <section class="panel">
+      <span class="status">Service permanently offline</span>
+      <h1>Offline Dice is now offline</h1>
+      <p>
+        After an incredible journey, Offline Dice has officially shut down.
+        The website and its features are no longer available. There will be
+        no further countdown extensions or reopening.
+      </p>
+      <div class="thanks">
+        <p><strong>Thank you for being part of the journey.</strong></p>
+        <p>
+          Thank you to everyone who visited the website, played, shared it,
+          and supported the project. We appreciate every one of you.
+        </p>
+      </div>
+      <div class="footer">OFFLINE-DICE.DE &nbsp;·&nbsp; END OF SERVICE</div>
+    </section>
   </main>
 </body>
 </html>
