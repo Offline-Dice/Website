@@ -1,0 +1,113 @@
+/* Offline Dice – Winter-Look. Zum Abschalten: die winter.css / winter.js Zeilen aus den HTML-Dateien löschen. */
+
+/* Winterlandschaft schon beim ersten Laden (ein selbst gewähltes Theme überschreibt das) */
+body {
+  background: #07152b url("christmas-background.png") center center / cover no-repeat fixed;
+}
+
+/* Vereiste Glas-Kästen */
+.side-box,
+.wrapper,
+.last20-rolls {
+  background: linear-gradient(165deg, rgba(190, 225, 255, .20), rgba(16, 42, 78, .72) 38%, rgba(8, 24, 50, .80)) !important;
+  border: 1px solid rgba(205, 235, 255, .55) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, .55),
+    inset 0 0 28px rgba(150, 210, 255, .18),
+    0 14px 38px rgba(0, 8, 24, .55) !important;
+}
+
+/* Überschriften mit Eis-Schimmer */
+.wrapper > .title,
+.last20-title,
+.top-streamer-title {
+  color: #eef8ff !important;
+  text-shadow: 0 0 14px rgba(150, 215, 255, .75), 0 3px 0 rgba(20, 70, 130, .85) !important;
+}
+
+/* Streamer-Karten */
+.stream-btn,
+.get-listed-btn {
+  background: linear-gradient(180deg, rgba(225, 243, 255, .18), rgba(120, 180, 235, .08)) !important;
+  border-color: rgba(205, 235, 255, .40) !important;
+}
+.stream-btn:hover,
+.get-listed-btn:hover {
+  box-shadow: 0 0 20px rgba(170, 220, 255, .55) !important;
+}
+
+/* Auswahlfelder */
+.dropdown-container select {
+  background-color: #eef8ff !important;
+  border-color: #9fd2ff !important;
+  color: #12365f !important;
+}
+
+/* Würfel-Knopf wie ein Eisblock */
+#rollButton {
+  background: linear-gradient(180deg, #ffffff 0%, #cdeaff 45%, #79bdf5 100%) !important;
+  color: #0d3563 !important;
+  border: 2px solid #ffffff !important;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, .8) !important;
+  box-shadow: 0 6px 0 #3f7fb8, 0 0 24px rgba(160, 215, 255, .65) !important;
+}
+#rollButton:active {
+  box-shadow: 0 2px 0 #3f7fb8, 0 0 16px rgba(160, 215, 255, .5) !important;
+}
+
+/* Schnee-Ebene: liegt über der Seite, aber unter den schwebenden Knöpfen und Fenstern */
+#od-snow {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9000;
+}
+
+/* Schnee an/aus (oben rechts, unter der Online-Anzeige) */
+#od-snow-toggle {
+  position: fixed !important;
+  top: 66px !important;
+  right: 20px !important;
+  left: auto !important;
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  height: auto !important;
+  margin: 0 !important;
+  z-index: 9999;
+  padding: 7px 13px !important;
+  border-radius: 16px;
+  border: 1px solid rgba(205, 235, 255, .55);
+  background: rgba(8, 28, 56, .72) !important;
+  color: #eef8ff !important;
+  font: 700 13px Arial, sans-serif !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .35) !important;
+  cursor: pointer;
+}
+
+/* während des Würfelns ist der Schalter weg */
+body.dice-focus-mode #od-snow-toggle {
+  display: none !important;
+}
+
+body.od-snowballing,
+body.od-snowballing * {
+  cursor: grabbing !important;
+  user-select: none !important;
+  -webkit-user-select: none !important;
+}
+
+/* Handy: Schalter nur als kleine Schneeflocke unter dem Profil-Knopf */
+@media (max-width: 700px) {
+  #od-snow-toggle {
+    top: 68px !important;
+    right: auto !important;
+    left: 15px !important;
+    font-size: 0 !important;
+    padding: 6px 10px !important;
+  }
+  #od-snow-toggle::before { content: "❄️"; font-size: 15px; }
+  #od-snow-toggle[aria-pressed="false"] { opacity: .5; }
+}
