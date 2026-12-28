@@ -1,598 +1,110 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-
-<link rel="icon" type="image/x-icon" href="/favicon.ico">
-<link rel="shortcut icon" href="/favicon.ico">
-<link rel="icon" type="image/png" href="/favicon.png">
-<link href="favicon.png" rel="icon" type="image/png"/>
-<script src="od-runtime-1.js" id="od-runtime-1"></script>
-<script src="od-runtime-2.js" id="od-runtime-2"></script>
-<script src="od-runtime-3.js" id="od-runtime-3"></script>
-<!-- Offline Dice anti-copy/domain protection: this only allows the production domain. -->
-<script src="protection-domain.js"></script>
-<meta content="ca-pub-1301082827362326" name="google-adsense-account"/>
-<meta charset="utf-8"/>
-<meta content="Ax_6xf2l0NXuXujBYAILdl-E3RoQdvSUd76i837jwJg" name="google-site-verification">
-<title>Offline Dice Color Game</title>
-<meta content="Play Roll Color Dice — a fun online color dice and wheel game! Roll the dice, spin the wheel, and enjoy " name="description"/>
-<meta content="roll color dice, offline dice, color game," name="keywords">
-<meta content="Offline Dice" name="author"/>
-<meta content="index, follow" name="robots"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&amp;display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="main.css">
-</meta>
-<link rel="stylesheet" href="announcement-animation.css">
-<link rel="stylesheet" href="stream-button.css">
-<link rel="stylesheet" href="last20RollsStyle.css" id="last20RollsStyle">
-<link rel="stylesheet" href="miniCounterStyle.css" id="miniCounterStyle">
-<link rel="stylesheet" href="offline-dice-live-battle-style.css" id="offline-dice-live-battle-style">
-<link rel="stylesheet" href="od-ban-overlay-css.css" id="od-ban-overlay-css">
-<link rel="stylesheet" href="od-vip-room-css.css" id="od-vip-room-css">
-<link rel="stylesheet" href="glass-chat-redesign.css">
-<link rel="stylesheet" href="adaptive-chat-final.css" id="adaptive-chat-final">
-<link rel="stylesheet" href="chat-clean-final.css" id="chat-clean-final">
-<link rel="stylesheet" href="chat-position-unread.css" id="chat-position-unread">
-<link rel="stylesheet" href="chat-roll-position-final.css" id="chat-roll-position-final">
-<link rel="stylesheet" href="chat-open-spacing.css" id="chat-open-spacing">
-<link rel="stylesheet" href="chat-send-clearance-animation.css" id="chat-send-clearance-animation">
-<link rel="stylesheet" href="chat-no-overlap-final.css" id="chat-no-overlap-final">
-<link rel="stylesheet" href="chat-role-gold-stable.css" id="chat-role-gold-stable">
-<link rel="stylesheet" href="offline-dice-admin-control-enhancements.css" id="offline-dice-admin-control-enhancements">
-<link rel="stylesheet" href="slow-reveal-control-css.css" id="slow-reveal-control-css">
-<link rel="stylesheet" href="slow-reveal-font-color-override.css" id="slow-reveal-font-color-override">
-<link rel="stylesheet" href="od-social-links-css.css" id="od-social-links-css">
-<link rel="stylesheet" href="worker-dice-style-loader.css" id="worker-dice-style-loader">
-<script src="worker-dice-style.js"></script>
-<link rel="stylesheet" href="final-get-listed-fix.css" id="final-get-listed-fix">
-<link rel="stylesheet" href="announcement-left-of-social.css" id="announcement-left-of-social">
-</meta><link rel="stylesheet" href="ralo-top-streamer-one-row.css" id="ralo-top-streamer-one-row">
-
-<link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#111111">
-<script src="offline-dice-pwa-early.js?v=20261120c" id="offline-dice-pwa-early"></script>
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="apple-touch-icon" href="/offline-dice-icon.png">
-
-
-<link rel="stylesheet" href="tiktokhakki-name-fix.css" id="tiktokhakki-name-fix">
-
-
-<link rel="stylesheet" href="last20-new-style.css" id="last20-new-style">
-<style id="offline-dice-event-card-css">
-#od-event-card[hidden]{display:none!important}
-#od-event-card{position:relative;isolation:isolate;overflow:hidden;width:min(980px,calc(100% - 32px));margin:22px auto;padding:22px 24px;border:1px solid rgba(116,154,255,.34);border-radius:22px;background:radial-gradient(circle at 90% 0%,rgba(143,88,255,.24),transparent 38%),linear-gradient(135deg,rgba(14,28,54,.97),rgba(20,15,38,.97));box-shadow:0 18px 50px rgba(0,0,0,.3);color:#fff;font-family:Arial,sans-serif}
-#od-event-card:before{content:"";position:absolute;z-index:-1;width:220px;height:220px;right:-80px;bottom:-145px;border-radius:50%;background:#3b82f6;filter:blur(80px);opacity:.35}
-.od-event-card-head,.od-event-card-foot{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
-.od-event-card-chip,.od-event-card-status{display:inline-flex;align-items:center;gap:7px;border-radius:999px;padding:7px 11px;font-size:11px;font-weight:900;letter-spacing:.08em;text-transform:uppercase}
-.od-event-card-chip{background:rgba(255,255,255,.1);color:#d9e7ff}
-.od-event-card-status{background:rgba(33,150,243,.2);color:#93c5fd}
-.od-event-card-status.is-live{background:rgba(239,68,68,.18);color:#ff9b9b}
-.od-event-card h2{margin:14px 0 7px;font-size:clamp(24px,4vw,34px);letter-spacing:-.5px;color:#fff}
-.od-event-card-description{margin:0;max-width:760px;color:rgba(255,255,255,.76);line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}
-.od-event-card-foot{margin-top:18px}
-.od-event-card-time{display:flex;flex-direction:column;gap:5px;color:rgba(255,255,255,.67);font-size:12px}
-.od-event-card-countdown{color:#fff;font-size:15px;font-weight:900;letter-spacing:.02em}
-.od-event-card-join{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:12px;background:linear-gradient(135deg,#318cf5,#7658f7);color:#fff;text-decoration:none;font-size:14px;font-weight:900;box-shadow:0 8px 24px rgba(48,110,238,.3);transition:transform .16s ease,filter .16s ease}
-.od-event-card-join:hover{transform:translateY(-2px);filter:brightness(1.08)}
-@media(max-width:560px){#od-event-card{padding:18px;margin:16px auto}.od-event-card-foot{align-items:stretch}.od-event-card-join{width:100%;box-sizing:border-box}}
-</style>
-
-<style id="top-streamer-box-fit-content">
-/* Top-Streamer-Kästen nur so hoch wie ihr tatsächlicher Inhalt */
-.layout-row { align-items: flex-start !important; }
-.layout-row > .side-box { height: fit-content !important; min-height: 0 !important; align-self: flex-start !important; }
-.layout-row > .side-box > .side-content { height: auto !important; min-height: 0 !important; }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1a3a5a">
+  <meta name="description" content="Offline Dice has permanently shut down. Thank you for being part of the journey.">
+  <link rel="icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet">
+  <title>Service Offline – Offline Dice</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      padding: 32px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+      background: url("ChatGPT Image 27. Juni 2026, 19_14_28.png") center center / cover no-repeat fixed;
+    }
+    .page { width: min(100%, 760px); }
+    .logo {
+      display: block;
+      width: min(560px, 90%);
+      height: auto;
+      margin: 0 auto 18px;
+      filter: drop-shadow(0 4px 8px rgba(0,0,0,.4));
+    }
+    .panel {
+      padding: clamp(25px, 5vw, 42px);
+      border-radius: 14px;
+      background: rgba(0, 0, 0, .66);
+      border: 1px solid rgba(255,255,255,.2);
+      box-shadow: 0 8px 26px rgba(0,0,0,.28);
+    }
+    .status {
+      display: inline-block;
+      padding: 7px 13px;
+      border-radius: 5px;
+      background: rgba(210, 35, 35, .9);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 22px 0 14px;
+      font-family: 'Luckiest Guy', cursive;
+      font-size: clamp(32px, 6vw, 48px);
+      font-weight: 400;
+      line-height: 1.12;
+      text-shadow: 0 3px 5px rgba(0,0,0,.5);
+    }
+    p {
+      max-width: 590px;
+      margin: 0 auto;
+      color: rgba(255,255,255,.93);
+      font-size: 16px;
+      line-height: 1.75;
+    }
+    .thanks {
+      margin-top: 25px;
+      padding-top: 21px;
+      border-top: 1px solid rgba(255,255,255,.25);
+    }
+    .thanks strong { color: #ffd84d; }
+    .footer {
+      margin-top: 25px;
+      color: rgba(255,255,255,.78);
+      font-size: 12px;
+      letter-spacing: .08em;
+    }
+    @media (max-width: 600px) {
+      body { padding: 22px 13px; background-attachment: scroll; }
+      .logo { width: min(440px, 94%); margin-bottom: 12px; }
+      .panel { padding: 25px 19px; }
+      p { font-size: 14px; }
+    }
+  </style>
 </head>
 <body>
-
-<!-- OFFLINE DICE PROFILE DASHBOARD START -->
-<link rel="stylesheet" href="offline-dice-profile-dashboard.css" id="offline-dice-profile-dashboard">
-
-<div id="od-profile-dashboard">
-  <button class="odpd-open" id="odpdOpen" type="button">
-    <img class="odpd-open-avatar" id="odpdOpenAvatar" alt="">
-    <span class="odpd-open-copy">
-      <span class="odpd-open-name" id="odpdOpenName">Gast</span>
-      <span class="odpd-open-sub">PROFIL</span>
-    </span>
-    <span class="odpd-chevron">›</span>
-  </button>
-
-  <div class="odpd-screen" id="odpdScreen">
-    <div class="odpd-page">
-      <div class="odpd-topbar">
-        <div class="odpd-top-left">
-          <button class="odpd-back" id="odpdBack" type="button">← Back</button>
-          <h1 class="odpd-account-title">My account</h1>
-          <div class="odpd-account-sub">Logged in as <span id="odpdLoggedName">Gast</span></div>
-        </div>
-        <button class="odpd-logout" id="odpdLogout" type="button">Log out</button>
+  <main class="page">
+    <img class="logo" src="logo.png" alt="Offline Dice">
+    <section class="panel">
+      <span class="status">Service permanently offline</span>
+      <h1>Offline Dice is now offline</h1>
+      <p>
+        After an incredible journey, Offline Dice has officially shut down.
+        The website and its features are no longer available. There will be
+        no further countdown extensions or reopening.
+      </p>
+      <div class="thanks">
+        <p><strong>Thank you for being part of the journey.</strong></p>
+        <p>
+          Thank you to everyone who visited the website, played, shared it,
+          and supported the project. We appreciate every one of you.
+        </p>
       </div>
-
-      <section class="odpd-section">
-        <h2 class="odpd-section-title">My profile</h2>
-
-        <div class="odpd-photo-row">
-          <img class="odpd-photo" id="odpdPhoto" alt="">
-          <div class="odpd-photo-copy">
-            <div class="odpd-photo-label">Profile photo</div>
-            <div class="odpd-file-row">
-              <input id="odpdFile" type="file" accept="image/png,image/jpeg,image/gif" hidden>
-              <button class="odpd-file-btn" id="odpdChooseFile" type="button">Choose file</button>
-              <span class="odpd-file-name" id="odpdFileName">No file selected</span>
-            </div>
-            <div class="odpd-help">PNG, JPG or GIF, max 5 MB.</div>
-          </div>
-        </div>
-
-        <div class="odpd-field">
-          <label class="odpd-label" for="odpdName">Display name</label>
-          <input class="odpd-input" id="odpdName" maxlength="24" autocomplete="off" placeholder="Kenzy">
-          <div class="odpd-field-help">This is how you're shown. Leave empty to use your username (<span id="odpdUsernameHelp">Gast</span>).</div>
-        </div>
-
-        <div class="odpd-field">
-          <label class="odpd-label" for="odpdBio">Bio</label>
-          <textarea class="odpd-textarea" id="odpdBio" maxlength="180" placeholder="Tell something about yourself..."></textarea>
-        </div>
-
-        <div class="odpd-actions">
-          <button class="odpd-save" id="odpdSave" type="button">Save profile</button>
-          <button class="odpd-view" id="odpdView" type="button">View my profile</button>
-        </div>
-        <div class="odpd-error" id="odpdError"></div>
-
-        <div class="odpd-profile-view" id="odpdProfileView">
-          <div class="odpd-profile-view-head">
-            <img class="odpd-view-avatar" id="odpdViewAvatar" alt="">
-            <div class="odpd-view-name" id="odpdViewName">Gast</div>
-          </div>
-          <div class="odpd-view-bio" id="odpdViewBio"></div>
-        </div>
-      </section>
-
-      
-    </div>
-  </div>
-</div>
-
-<script src="offline-dice-profile-dashboard-script.js" id="offline-dice-profile-dashboard-script"></script>
-<!-- OFFLINE DICE PROFILE DASHBOARD END -->
-
-<div aria-hidden="true" id="od-ban-overlay">
-<div class="od-ban-card">
-<div class="od-ban-icon">⛔</div>
-<div class="od-ban-title">You are banned</div>
-<div class="od-ban-text">
-      Your access to Offline Dice has been blocked by an administrator.
-    </div>
-</div>
-</div>
-<div id="announcementBox" style="display:none;"><div id="announcementTitle">📢 Announcement</div><div id="announcementText"></div></div>
-<section aria-labelledby="od-event-title" class="od-event-card" id="od-event-card" hidden>
-  <div class="od-event-card-head">
-    <span class="od-event-card-chip" id="od-event-category">Community Event</span>
-    <span class="od-event-card-status" id="od-event-status">UPCOMING</span>
-  </div>
-  <h2 id="od-event-title"></h2>
-  <p class="od-event-card-description" id="od-event-description"></p>
-  <div class="od-event-card-foot">
-    <div class="od-event-card-time">
-      <span id="od-event-time"></span>
-      <span aria-live="off" class="od-event-card-countdown" id="od-event-countdown"></span>
-    </div>
-    <a class="od-event-card-join" id="od-event-join" rel="noopener noreferrer" target="_blank"></a>
-  </div>
-</section>
-<h1 class="hidden-h1">ROLL COLOR DICE 🎲 — Online Color Dice and Wheel Game</h1>
-<p class="intro">
-        Welcome to <strong>Offline Dice</strong> — the ultimate online color dice.
-      
-        Simple, fun, and free to play anytime — no downloads needed!
-    </p>
-<header class="top-header">
-<img alt="Offline Dice Logo" class="top-logo" src="logo.png"/>
-</header>
-<div class="layout-row">
-<div class="side-box">
-<div class="side-content">
-<div class="top-streamer-title">Top Streamer</div>
-<a class="stream-btn" data-top-streamer-username="flexy_22837" href="https://www.tiktok.com/@flexy_22837?is_from_webapp=1&amp;sender_device=pc" rel="noopener noreferrer" target="_blank">
-<img alt="C8zb" src="C8zb.jpg"/>
-<span>C8zb</span>
-<span aria-hidden="true" class="top-streamer-live-badge">LIVE</span></a>
-
-<a class="stream-btn" data-top-streamer-username="sabtraden89" href="https://www.tiktok.com/@sabtraden89?is_from_webapp=1&amp;sender_device=pc" target="_blank">
-<img alt="Skyandsand" src="Skyandsand.jpg"/>
-<span style="font-size:13px;white-space:nowrap;letter-spacing:-0.35px;">Skyandsand</span>
-<span aria-hidden="true" class="top-streamer-live-badge">LIVE</span></a>
-
-<a class="stream-btn" data-top-streamer-username="diceblox.germany" href="https://www.tiktok.com/@diceblox.germany?is_from_webapp=1&sender_device=pc" rel="noopener noreferrer" target="_blank">
-<img alt="diceblox" src="data:image/jpeg;base64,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"/>
-<span>diceblox</span>
-<span aria-hidden="true" class="top-streamer-live-badge">LIVE</span></a>
-
-
-<button aria-label="Get Listed Here" class="get-listed-btn" type="button">
-<span aria-hidden="true" class="get-listed-plus">+</span>
-<span class="get-listed-copy"><span class="get-listed-label">Get Listed Here</span></span>
-</button>
-</div>
-</div>
-<div aria-hidden="true" id="od-vip-room">
-<div class="od-vip-inner">
-<img alt="" class="od-vip-image" id="od-vip-image"/>
-<div class="od-vip-copy">
-<div class="od-vip-name" id="od-vip-name"></div>
-<div class="od-vip-label" id="od-vip-label">VIP ROOM</div>
-</div>
-</div>
-</div>
-<div class="wrapper">
-<div class="title">ROLL COLOR DICE</div>
-<div class="dropdown-container">
-<select id="numDice">
-<option value="1">1 Dice</option>
-<option value="2">2 Dice</option>
-<option value="3">3 Dice</option>
-<option value="4">4 Dice</option>
-<option value="5">5 Dice</option>
-<option value="6">6 Dice</option>
-</select>
-<select id="colorDice">
-<option value="color">Color Dice</option>
-<option value="coinflip">Coinflip</option>
-<option value="livebattle">COLOR DICE Battle</option>
-</select>
-<select id="themeSelect">
-<option selected="" value="default">SELECT THEME</option>
-<option value="sab-blue">SAB-BLUE</option>
-<option value="green">GREEN</option>
-<option value="sab-green">SAB-GREEN</option>
-<option value="red">RED</option>
-<option value="sab-red">SAB-RED</option>
-<option value="pink">PINK</option>
-<option value="bw">B&amp;W</option>
-<option value="sab-black">SAB-BLACK</option>
-<option value="bronze">BRONZE</option>
-<option value="silver">SILVER</option>
-<option value="sakura">SAKURA</option>
-<option value="clouds">CLOUDS</option>
-<option value="galaxy">GALAXY</option>
-<option value="spongebob">SPONGEBOB</option>
-<option value="japanese-temple">JAPANESE TEMPLE</option>
-<option value="midnight">MIDNIGHT</option>
-<option value="christmas">CHRISTMAS</option>
-</select>
-</div>
-<div class="dice-result" id="diceResultArea"></div>
-<div aria-hidden="true" id="lbWinnerOverlay">
-<div class="lb-winner-box">
-<div class="lb-winner-small">WINNER</div>
-<div class="lb-winner-name" id="lbWinnerName">PLAYER</div>
-<div class="lb-winner-score" id="lbWinnerScore">0 HITS</div>
-<button id="lbWinnerClose" type="button">CONTINUE</button>
-</div>
-</div>
-<div aria-hidden="true" id="liveBattleArea">
-<div class="lb-battle-dice-row" id="lbBattlePlayers">
-<div class="lb-battle-player" id="lbBattlePlayer1">
-<div class="lb-player-name" id="lbPlayerDisplay1">PLAYER 1</div>
-<div class="lb-hits"><span id="lbHits1">0</span> HITS</div>
-<div class="lb-current-color" id="lbCurrentColor1">🔵 Blue</div>
-</div>
-<div class="lb-battle-player" id="lbBattlePlayer2">
-<div class="lb-player-name" id="lbPlayerDisplay2">PLAYER 2</div>
-<div class="lb-hits"><span id="lbHits2">0</span> HITS</div>
-<div class="lb-current-color" id="lbCurrentColor2">🟢 Green</div>
-</div>
-<div class="lb-battle-player lb-extra-player" hidden="" id="lbBattlePlayer3">
-<div class="lb-player-name" id="lbPlayerDisplay3">PLAYER 3</div>
-<div class="lb-hits"><span id="lbHits3">0</span> HITS</div>
-<div class="lb-current-color" id="lbCurrentColor3">🟠 Orange</div>
-</div>
-<div class="lb-battle-player lb-extra-player" hidden="" id="lbBattlePlayer4">
-<div class="lb-player-name" id="lbPlayerDisplay4">PLAYER 4</div>
-<div class="lb-hits"><span id="lbHits4">0</span> HITS</div>
-<div class="lb-current-color" id="lbCurrentColor4">🟡 Yellow</div>
-</div>
-</div>
-<div class="lb-single-battle-die" id="lbDiceArea"></div>
-<div class="lb-roll-progress" id="lbRollProgress">ROLL 0 / 10</div>
-<div class="lb-player-settings" id="lbPlayerSettings">
-<div class="lb-setting" id="lbSetting1">
-<input autocomplete="off" id="lbName1" maxlength="16" placeholder="PLAYER 1 NAME"/>
-<div class="lb-setting-label">CHOOSE COLOR</div>
-<div class="lb-colors">
-<button class="lb-color selected" data-color="#0066ff" data-name="Blue" data-player="1" style="background:#0066ff" type="button"></button>
-<button class="lb-color" data-color="#ef4444" data-name="Red" data-player="1" style="background:#ef4444" type="button"></button>
-<button class="lb-color" data-color="#f59e0b" data-name="Orange" data-player="1" style="background:#f59e0b" type="button"></button>
-<button class="lb-color" data-color="#facc15" data-name="Yellow" data-player="1" style="background:#facc15" type="button"></button>
-<button class="lb-color" data-color="#008b00" data-name="Green" data-player="1" style="background:#008b00" type="button"></button>
-<button class="lb-color" data-color="#8b2be2" data-name="Purple" data-player="1" style="background:#8b2be2" type="button"></button>
-</div>
-</div>
-<div class="lb-setting" id="lbSetting2">
-<input autocomplete="off" id="lbName2" maxlength="16" placeholder="PLAYER 2 NAME"/>
-<div class="lb-setting-label">CHOOSE COLOR</div>
-<div class="lb-colors">
-<button class="lb-color" data-color="#0066ff" data-name="Blue" data-player="2" style="background:#0066ff" type="button"></button>
-<button class="lb-color" data-color="#ef4444" data-name="Red" data-player="2" style="background:#ef4444" type="button"></button>
-<button class="lb-color" data-color="#f59e0b" data-name="Orange" data-player="2" style="background:#f59e0b" type="button"></button>
-<button class="lb-color" data-color="#facc15" data-name="Yellow" data-player="2" style="background:#facc15" type="button"></button>
-<button class="lb-color selected" data-color="#008b00" data-name="Green" data-player="2" style="background:#008b00" type="button"></button>
-<button class="lb-color" data-color="#8b2be2" data-name="Purple" data-player="2" style="background:#8b2be2" type="button"></button>
-</div>
-</div>
-<div class="lb-setting lb-extra-setting" hidden="" id="lbSetting3">
-<input autocomplete="off" id="lbName3" maxlength="16" placeholder="PLAYER 3 NAME"/>
-<div class="lb-setting-label">CHOOSE COLOR</div>
-<div class="lb-colors">
-<button class="lb-color" data-color="#0066ff" data-name="Blue" data-player="3" style="background:#0066ff" type="button"></button>
-<button class="lb-color" data-color="#ef4444" data-name="Red" data-player="3" style="background:#ef4444" type="button"></button>
-<button class="lb-color selected" data-color="#f59e0b" data-name="Orange" data-player="3" style="background:#f59e0b" type="button"></button>
-<button class="lb-color" data-color="#facc15" data-name="Yellow" data-player="3" style="background:#facc15" type="button"></button>
-<button class="lb-color" data-color="#008b00" data-name="Green" data-player="3" style="background:#008b00" type="button"></button>
-<button class="lb-color" data-color="#8b2be2" data-name="Purple" data-player="3" style="background:#8b2be2" type="button"></button>
-</div>
-</div>
-<div class="lb-setting lb-extra-setting" hidden="" id="lbSetting4">
-<input autocomplete="off" id="lbName4" maxlength="16" placeholder="PLAYER 4 NAME"/>
-<div class="lb-setting-label">CHOOSE COLOR</div>
-<div class="lb-colors">
-<button class="lb-color" data-color="#0066ff" data-name="Blue" data-player="4" style="background:#0066ff" type="button"></button>
-<button class="lb-color" data-color="#ef4444" data-name="Red" data-player="4" style="background:#ef4444" type="button"></button>
-<button class="lb-color" data-color="#f59e0b" data-name="Orange" data-player="4" style="background:#f59e0b" type="button"></button>
-<button class="lb-color selected" data-color="#facc15" data-name="Yellow" data-player="4" style="background:#facc15" type="button"></button>
-<button class="lb-color" data-color="#008b00" data-name="Green" data-player="4" style="background:#008b00" type="button"></button>
-<button class="lb-color" data-color="#8b2be2" data-name="Purple" data-player="4" style="background:#8b2be2" type="button"></button>
-</div>
-</div>
-</div>
-<div class="lb-player-management">
-<button class="lb-management-btn" id="lbAddPlayerButton" type="button">＋ ADD PLAYER</button>
-<button class="lb-management-btn" disabled="" id="lbRemovePlayerButton" type="button">− REMOVE PLAYER</button>
-</div>
-<div class="lb-player-count" id="lbPlayerCount">2 / 4 PLAYERS</div>
-<div class="lb-bottom">
-<select aria-label="Number of rolls" id="lbRollCount">
-<option value="5">5 ROLLS</option>
-<option selected="" value="10">10 ROLLS</option>
-<option value="20">20 ROLLS</option>
-<option value="50">50 ROLLS</option>
-</select>
-<button id="lbSpinButton" type="button">ROLL AGAIN !</button>
-<button id="lbAutoRollButton" type="button">AUTO ROLL</button>
-</div>
-</div>
-<div <div="" id="verifyBox" style="
-margin:8px auto 4px;
-padding:0;
-color:white;
-width:90%;
-max-width:650px;
-text-align:center;
-background:transparent;
-">
-<div class="verify-id-line">
-<span class="verify-id-prefix">ID:</span>
-<span class="verify-code-inline" id="verifyCodeDisplay">Roll to generate code</span>
-<a class="verify-text-link" href="verify.html" target="_blank">- Verify</a>
-</div>
-</div>
-<div class="wheel-wrapper" id="wheelWrapper" style="display: none;">
-<div class="coin-stage">
-<div class="coin" id="coin">
-<div class="coin-face coin-heads">HEADS</div>
-<div class="coin-face coin-tails">TAILS</div>
-</div>
-</div>
-<div id="winnerText"></div>
-</div>
-<div id="persistentAnnouncementBox" style="display:none;">
-<span id="persistentAnnouncementText"></span><span id="persistentAnnouncementLink"><a href="#" id="persistentAnnouncementLinkAnchor" rel="noopener noreferrer" target="_blank"></a></span>
-</div>
-<button id="rollButton">ROLL AGAIN !</button>
-<div id="rollCounter" class="roll-counter" aria-label="Counter">
-<div class="roll-counter-side">
-<button type="button" onclick="changeRollCounter(-1)">-1</button>
-<button type="button" onclick="changeRollCounter(-10)">-10</button>
-<button type="button" onclick="changeRollCounter(-100)">-100</button>
-</div>
-<div id="rollCounterValue" class="roll-counter-value">+0</div>
-<div class="roll-counter-side">
-<button type="button" onclick="changeRollCounter(1)">+1</button>
-<button type="button" onclick="changeRollCounter(10)">+10</button>
-<button type="button" onclick="changeRollCounter(100)">+100</button>
-</div>
-</div>
-<div id="provablyFairBox" style="display:none;">
-<code id="serverSeedHash">Loading...</code>
-<input id="clientSeedInput" type="text"/>
-<span id="nonceValue">0</span>
-</div>
-<div class="mini-counter" id="miniCounter">
-<button class="dice-counter-button" id="offlineDiceInstallBtn" type="button">Install App</button>
-</div>
-<div class="color-container">
-<div class="color-info" id="colorInfo">
-                Possible colors are:
-                <span style="color: red; font-weight: bold;">Red</span>,
-                <span style="color: orange; font-weight: bold;">Orange</span>,
-                <span style="color: gold; font-weight: bold;">Yellow</span>,
-                <span style="color: green; font-weight: bold;">Green</span>,
-                <span style="color: blue; font-weight: bold;">Blue</span>, and
-                <span style="color: purple; font-weight: bold;">Purple</span>.
-            </div>
-</div>
-</div>
-<div class="side-box">
-<div class="side-content">
-<div class="top-streamer-title">Top Streamer</div>
-<a class="stream-btn" data-top-streamer-username="kenzy_trades" href="https://www.tiktok.com/@kenzy_trades?is_from_webapp=1&amp;sender_device=pc" target="_blank">
-<img alt="Kenzy" src="Kenzy.jpg"/>
-<span>Kenzy</span>
-<span aria-hidden="true" class="top-streamer-live-badge">LIVE</span></a>
-
-<a class="stream-btn" data-top-streamer-username="tiktokhakki" href="https://www.tiktok.com/@tiktokhakki?is_from_webapp=1&amp;sender_device=pc" rel="noopener noreferrer" target="_blank">
-<img alt="tiktokhakki" src="tiktokhakki.jpg"/>
-<span>TIKTOKHAKKI</span>
-<span aria-hidden="true" class="top-streamer-live-badge">LIVE</span></a>
-<a class="stream-btn" data-top-streamer-username="52.zoro" href="https://www.tiktok.com/@52.zoro?is_from_webapp=1&amp;sender_device=pc" rel="noopener noreferrer" target="_blank"><img alt="ZORO" src="ZORO.jpg"/><span>ZORO</span><span aria-hidden="true" class="top-streamer-live-badge">LIVE</span></a>
-<button aria-label="Get Listed Here" class="get-listed-btn" type="button">
-<span aria-hidden="true" class="get-listed-plus">+</span>
-<span class="get-listed-copy"><span class="get-listed-label">Get Listed Here</span></span>
-</button>
-</div>
-</div>
-</div>
-<div class="last20-rolls" id="last20Rolls">
-<div class="last20-title">LAST 20 ROLLS</div>
-<div class="last20-label">STATS</div>
-<div class="last20-stats" id="last20Stats"></div>
-<div id="last20Current"></div>
-<div class="last20-label" style="margin-top:16px;">PREVIOUS ROLLS</div>
-<div id="last20Previous"></div>
-</div>
-<div aria-hidden="true" id="listedPopup">
-<div aria-label="Get Listed Here" aria-modal="true" class="listed-popup-box" role="dialog">
-<button aria-label="Close" class="listed-popup-close" type="button">×</button>
-<div class="listed-popup-text">If you want to be a top streamer or a VIP, join our Discord and open a ticket.</div>
-<a class="listed-popup-discord" href="https://discord.com/invite/GtsH5jpSUn" rel="noopener noreferrer" target="_blank">Join our Dc</a>
-</div>
-</div>
-<script src="listed-popup-script.js" id="listed-popup-script"></script>
-<script src="game-main.js?v=christmas-colors-20261103"></script>
-<!-- Provably Fair scaffold added by ChatGPT -->
-<script src="provably-fair.js"></script>
-<link rel="stylesheet" href="offline-dice-chat-css.css" id="offline-dice-chat-css">
-<button aria-label="Chat öffnen" id="od-chat-launcher" title="Chat öffnen" type="button"><span id="od-chat-unread">0</span>
-<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 11.2a7.8 7.8 0 0 1-8 7.8 8.5 8.5 0 0 1-3.4-.7L4 20l1.8-4A7.5 7.5 0 0 1 4 11.2 7.8 7.8 0 0 1 12 4a7.8 7.8 0 0 1 8 7.2Z"></path><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"></path></svg>
-<span class="od-chat-dot"></span>
-</button>
-<div aria-label="Public Chat" class="od-chat-hidden" id="od-public-chat">
-<div class="od-chat-head">
-<div>
-<div class="od-chat-title">💬 Public Chat</div>
-<div class="od-chat-status" id="od-chat-status">Verbinde mit Chat …</div>
-</div>
-<button aria-label="Chat schließen" class="od-chat-close" id="od-chat-close" type="button">×</button>
-</div>
-<div class="od-chat-messages" id="od-chat-messages">
-<div class="od-chat-empty" id="od-chat-empty">Noch keine Nachrichten.</div>
-</div>
-<form class="od-chat-form" id="od-chat-form">
-<input autocomplete="off" class="od-chat-input" id="od-chat-input" maxlength="300" placeholder="Nachricht schreiben …" required="" type="text"/>
-<button aria-label="Nachricht senden" class="od-chat-send" id="od-chat-send" type="submit">➤</button>
-</form>
-</div>
-<script src="od-public-chat-script.js" id="od-public-chat-script" type="module"></script>
-<!-- Firebase Online Counter -->
-<div id="onlineCounter" style="
-position:fixed;
-top:20px;
-right:20px;
-background:rgba(0,0,0,.45);
-color:white;
-padding:8px 16px;
-border-radius:16px;
-font-family:Arial,sans-serif;
-font-weight:bold;
-z-index:9999;">
-🟢 Online 0
-</div>
-<span class="od-user-box-name" id="od-user-box-name"></span>
-<script src="firebase-core.js" type="module"></script>
-
-<link rel="stylesheet" href="rollCounterStyle.css" id="rollCounterStyle">
-<link rel="stylesheet" href="offline-dice-install-clean-style.css" id="offline-dice-install-clean-style">
-
-<!-- Anti Ban Mode -->
-<link rel="stylesheet" href="anti-ban.css">
-<script src="anti-ban.js"></script>
-<a class="announcements-link" href="Announcements.html">📢 Announcements</a>
-<link rel="stylesheet" href="footer.css">
-<div class="offline-dice-footer">© 2026 OFFLINE-DICE.DE</div>
-<link rel="stylesheet" href="server-restart-overlay-exact-css.css" id="server-restart-overlay-exact-css">
-<link rel="stylesheet" href="website-paused-overlay-exact-css.css" id="website-paused-overlay-exact-css">
-<link rel="stylesheet" href="clean-blue-intro.css" id="clean-blue-intro">
-<div aria-hidden="true" id="server-restart-overlay">
-<div class="od-intro-ring"></div>
-<div class="od-intro-core"></div>
-<img alt="Offline Dice" class="od-intro-logo"/>
-<div class="od-intro-shine"></div>
-<div class="server-restart-text">server Restart Now!</div>
-</div>
-<div aria-hidden="true" id="website-paused-overlay">
-<div class="od-intro-ring"></div>
-<div class="od-intro-core"></div>
-<img alt="Offline Dice" class="od-intro-logo"/>
-<div class="od-intro-shine"></div>
-<div class="website-paused-text">The website is paused.</div>
-</div>
-<link rel="stylesheet" href="offline-dice-login-css.css" id="offline-dice-login-css">
-<link rel="stylesheet" href="offline-dice-welcome-css.css" id="offline-dice-welcome-css">
-<div aria-hidden="true" id="od-intro">
-<div class="od-intro-ring"></div>
-<div class="od-intro-core"></div>
-<img alt="Offline Dice" class="od-intro-logo"/>
-<div class="od-intro-shine"></div>
-<div aria-hidden="true" class="od-login-phase">
-<div class="od-login-stars"></div>
-<form autocomplete="on" class="od-login-card" id="od-login-form">
-<div class="od-login-icon">👤</div>
-<h2 class="od-login-title">Welcome</h2>
-<p class="od-login-subtitle">Choose your name to continue</p>
-<input autocomplete="nickname" class="od-login-input" id="od-login-name" maxlength="24" placeholder="Your name" required="" type="text"/>
-<button class="od-login-button" type="submit">Continue</button>
-<div aria-live="polite" class="od-login-error" id="od-login-error"></div>
-</form>
-</div>
-<div aria-hidden="true" class="od-welcome-phase">
-<div class="od-welcome-stars"></div>
-<div class="od-welcome-glow"></div>
-<div class="od-welcome-box">
-<div class="od-welcome-small">Welcome back</div>
-<div class="od-welcome-name" id="od-welcome-name"></div>
-<div class="od-welcome-line"></div>
-</div>
-</div>
-</div>
-<script src="clean-blue-intro-script.js" id="clean-blue-intro-script" type="module"></script>
-<script src="offline-dice-live-battle-script.js" id="offline-dice-live-battle-script"></script>
-<script src="od-ban-check.js" id="od-ban-check"></script>
-<script src="od-vip-room-listener.js" id="od-vip-room-listener" type="module"></script>
-<script src="chat-unread-counter.js" id="chat-unread-counter" type="module"></script>
-<script src="chat-close-animation.js" id="chat-close-animation"></script>
-<script src="slow-reveal-toggle-script.js" id="slow-reveal-toggle-script"></script>
-<div aria-label="Social links" id="od-social-links">
-<a aria-label="TikTok" class="od-tiktok" href="https://www.tiktok.com/@offlinedice?is_from_webapp=1&amp;sender_device=pc" rel="noopener noreferrer" target="_blank">
-<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M16.7 2c.3 2.4 1.7 4.2 4.3 4.5v3.2c-1.6.1-3-.4-4.3-1.2v7.1c0 4.4-3.1 7.4-7.3 7.4-3.9 0-6.9-2.7-6.9-6.4 0-4.1 3.5-6.8 7.8-6.2v3.3c-2.2-.4-4 .8-4 2.8 0 1.7 1.4 2.9 3.1 2.9 2 0 3.8-1.3 3.8-4.2V2h3.5z"></path></svg></a>
-<a aria-label="Discord" class="od-discord" href="https://discord.com/invite/GtsH5jpSUn" rel="noopener noreferrer" target="_blank">
-<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19.5 4.2A16.2 16.2 0 0 0 15.5 3l-.5 1.1a14.7 14.7 0 0 0-6 0L8.5 3a16.2 16.2 0 0 0-4 1.2C2 7.8 1.3 11.4 1.7 15a16.5 16.5 0 0 0 5 2.5l1.2-1.7c-.7-.3-1.4-.6-2-1 .2-.2.4-.3.6-.5 3.9 1.8 8.1 1.8 12 0 .2.2.4.3.6.5-.6.4-1.3.7-2 1l1.2 1.7a16.5 16.5 0 0 0 5-2.5c.5-4.2-.8-7.8-3.8-10.8zM8.8 13.5c-1.2 0-2.1-1.1-2.1-2.4s1-2.4 2.1-2.4 2.1 1.1 2.1 2.4-.9 2.4-2.1 2.4zm6.4 0c-1.2 0-2.1-1.1-2.1-2.4s1-2.4 2.1-2.4 2.1 1.1 2.1 2.4-.9 2.4-2.1 2.4z"></path></svg></a>
-</div>
-<script src="od-runtime-4.js" id="od-runtime-4"></script>
-<script src="top-streamer-live-status.js" id="top-streamer-live-status"></script>
-<script src="offline-dice-last20-single.js" id="offline-dice-last20-single"></script>
-<script src="offline-dice-install-handler.js" id="offline-dice-install-handler"></script>
-
-<link rel="stylesheet" href="od-responsive-dice-rows-fix.css" id="od-responsive-dice-rows-fix">
-<script src="winter.js?v=2" id="od-winter-js"></script>
+      <div class="footer">OFFLINE-DICE.DE &nbsp;·&nbsp; END OF SERVICE</div>
+    </section>
+  </main>
 </body>
 </html>
-
-<link rel="stylesheet" href="od-profile-neutral-buttons-final.css" id="od-profile-neutral-buttons-final">
-
-
-<link rel="stylesheet" href="od-profile-final-neutral-override.css" id="od-profile-final-neutral-override">
-
-<link rel="stylesheet" href="od-chat-avatar-final-position.css" id="od-chat-avatar-final-position">
-<link rel="stylesheet" href="od-ui-polish.css" id="od-ui-polish">
-
-<script src="roll-counter-fix.js" id="roll-counter-fix"></script>
